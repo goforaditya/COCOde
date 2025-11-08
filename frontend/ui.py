@@ -1,9 +1,14 @@
 """Gradio UI for Refabtor Local."""
+import sys
+from pathlib import Path
+
+# Add parent directory to path so backend can be imported
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
 import gradio as gr
 import requests
 import threading
 import time
-from pathlib import Path
 import uvicorn
 from backend.main import app as fastapi_app
 
