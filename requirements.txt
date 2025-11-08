@@ -10,3 +10,15 @@ jsbeautifier>=1.14.0
 PyMuPDF>=1.23.0
 python-dotenv>=1.0.0
 aiofiles>=23.2.0
+aiofiles
+black
+faiss-cpu
+fastapi
+gradio
+jsbeautifier
+openai
+PyMuPDF
+python-dotenv
+requests
+sqlalchemy
+uvicorn[standard]
