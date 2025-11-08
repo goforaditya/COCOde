@@ -1,0 +1,193 @@
+/* Dark theme for Refabtor Local */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg-primary: #1e1e1e;
+    --bg-secondary: #252526;
+    --bg-tertiary: #2d2d30;
+    --text-primary: #cccccc;
+    --text-secondary: #858585;
+    --accent: #007acc;
+    --accent-hover: #0098ff;
+    --border: #3e3e42;
+    --success: #4ec9b0;
+    --error: #f48771;
+}
+
+body, .gradio-container {
+    font-family: 'JetBrains Mono', monospace !important;
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Chat messages */
+.message {
+    font-family: 'JetBrains Mono', monospace !important;
+    padding: 12px 16px;
+    margin: 8px 0;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+.message.user {
+    background-color: var(--bg-tertiary);
+    border-left: 3px solid var(--accent);
+}
+
+.message.assistant {
+    background-color: var(--bg-secondary);
+    border-left: 3px solid var(--success);
+}
+
+/* Code blocks */
+pre {
+    background-color: var(--bg-tertiary) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 6px !important;
+    padding: 16px !important;
+    overflow-x: auto;
+    font-family: 'JetBrains Mono', monospace !important;
+}
+
+code {
+    font-family: 'JetBrains Mono', monospace !important;
+    background-color: var(--bg-tertiary);
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.9em;
+}
+
+pre code {
+    background-color: transparent;
+    padding: 0;
+}
+
+/* Buttons */
+button {
+    font-family: 'JetBrains Mono', monospace !important;
+    background-color: var(--accent) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 4px !important;
+    padding: 8px 16px !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s !important;
+}
+
+button:hover {
+    background-color: var(--accent-hover) !important;
+}
+
+/* Input fields */
+input, textarea {
+    font-family: 'JetBrains Mono', monospace !important;
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 4px !important;
+    padding: 8px 12px !important;
+}
+
+input:focus, textarea:focus {
+    outline: none !important;
+    border-color: var(--accent) !important;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: var(--bg-secondary) !important;
+    border-right: 1px solid var(--border) !important;
+    padding: 16px;
+}
+
+/* Chat history items */
+.chat-item {
+    padding: 10px 12px;
+    margin: 4px 0;
+    background-color: var(--bg-tertiary);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.chat-item:hover {
+    background-color: var(--accent);
+}
+
+.chat-item.active {
+    background-color: var(--accent);
+    font-weight: 600;
+}
+
+/* File upload area */
+.file-upload {
+    border: 2px dashed var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    background-color: var(--bg-secondary);
+    transition: border-color 0.2s;
+}
+
+.file-upload:hover {
+    border-color: var(--accent);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-secondary);
+}
+
+/* Settings panel */
+.settings-panel {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 16px 0;
+}
+
+.settings-panel label {
+    color: var(--text-primary);
+    font-weight: 500;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* Status indicators */
+.status-success {
+    color: var(--success);
+}
+
+.status-error {
+    color: var(--error);
+}
+
+/* Copy button for code blocks */
+.copy-button {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: var(--bg-tertiary) !important;
+    border: 1px solid var(--border) !important;
+    padding: 4px 8px !important;
+    font-size: 0.8em !important;
+}
+
+.copy-button:hover {
+    background-color: var(--accent) !important;
+}
